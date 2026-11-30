@@ -1,4 +1,4 @@
-# Professional Portfolio — Zarak Afridi
+# Professional Portfolio — Zarak Afridi.
 
 A premium, modern, and minimalist professional portfolio showcasing cybersecurity expertise, academic achievements, certifications, and projects. 
 
