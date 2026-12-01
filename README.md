@@ -6,7 +6,7 @@ This portfolio has been completely modernized with a sleek dark-mode aesthetic, 
 
 ---
 
-## 🚀 Key Features
+## 🚀 Key Features .
 
 * **SaaS-Minimalist Aesthetic**: Completely customized using curated color palettes, subtle dark gradients, and smooth hover effects.
 * **Fluid Scroll-Hiding Navbar**: On mobile devices, the sticky top navigation automatically slides out of view on scroll-down to maximize readability and slides back in on scroll-up.
